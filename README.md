@@ -288,3 +288,8 @@ After completing these exercises, you will understand:
 **Course**: Operating Systems
 **Languages**: C / C++ / Shell Script
 **Platform**: Linux / WSL
+
+---
+
+## Author
+Nguyen Huu Tuyen 

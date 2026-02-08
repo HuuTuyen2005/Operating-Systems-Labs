@@ -1,0 +1,61 @@
+	
+Đề tài 4: Xây dựng ứng dụng shell (tương tự bash))
+
+- Cho phép gõ lệnh nội trú hoặc ngoại trú để thực thi
+- Cho phép redirection và pipe
+- Cho phép chạy lệnh nền bằng &
+- Cài đặt một số lệnh nội trú (cd, pwd, echo,...)
+- Cho phép các loại ngoặc '..', "..", `..`, wildcards (?*)
+- Ngôn ngữ: C/C++
+
+Đề tài 5: Xây dựng ứng dụng quản lý tiến trình trên Linux (tương tự Task Manager trên Windows))
+
+- Lấy thông tin về các tiến trình: https://man7.org/linux/man-pages/man5/proc.5.html (hoặc có thể sử dụng thư viện psutil của Python)
+- Ngôn ngữ: C/C++ hoặc Python
+
+	
+Đề tài 8: Xây dựng cấu trúc dữ liệu Blocking Queue và ứng dụng trong mô hình lập trình hướng sự kiện (event-driven programming))
+
+- Ngôn ngữ: C/C++
+
+	
+Đề tài 10: Xây dựng thư viện mutex cho các ứng dụng trên mạng theo cơ chế permission-based)
+
+- Ngôn ngữ: C/C++
+
+	
+Đề tài 12: Xây dựng chương trình ngăn một chương trình khác sử dụng một số system call nhất định)
+
+- Để đảm bảo an toàn cho máy tính khi chạy một chương trình, ta cần xây dựng một chương trình có tên saferun giúp ngăn cản chương trình đó thực hiện một số system call (VD: open, fork, socket, shutdown, kill,...)
+- Ví dụ khi chạy sẽ gõ lệnh "saferun -d:open,fork suspected -- a b c" để thực thi chương trình có tên suspected với các tham số a, b, c và không cho nó thực hiện các system call open và fork; hoặc gõ "saferun -e:read,write suspected -- a b c" để chạy và không cho thực hiện các system call ngoài read và write
+- Tham khảo cách làm: https://www.linuxjournal.com/article/6100
+- Ngôn ngữ: C/C++
+
+	
+Đề tài 13: Xây dựng chương trình kiểm tra code C/C++ tự động)
+
+- Yêu cầu viết một chương trình để kiểm tra code tự động, bằng cách tự động biên dịch và cho chạy thử chương trình đó với các test cases với input và output được chuẩn bị sẵn
+- Ngôn ngữ: C/C++
+
+	
+Đề tài 14: Xây dựng chương trình trên Windows ghi nhật ký các sự kiện từ chuột và bàn phím của người dùng)
+
+- Sử dụng Hooks API: https://learn.microsoft.com/en-us/windows/win32/winmsg/hooks
+- Có thể replay chuỗi sự kiện
+
+	
+Đề tài 15: Tạo ổ đĩa ảo trên Windows)
+
+- Ánh xạ ổ đĩa ảo từ một thư mục có sẵn được cấu hình trước
+- Sử dụng WDK:
++ https://learn.microsoft.com/en-us/windows-hardware/drivers/
++ https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/
++ https://learn.microsoft.com/en-us/windows-hardware/drivers/samples/file-system-driver-samples
+
+	
+Đề tài 16: Tạo hệ thống file ảo trên Linux)
+
+- Ánh xạ ổ đĩa ảo từ một thư mục có sẵn được cấu hình trước
+- Sử dụng thư viện FUSE:
++ https://github.com/libfuse/libfuse
++ https://developer.ibm.com/articles/l-fuse/#unpack-fuse1
