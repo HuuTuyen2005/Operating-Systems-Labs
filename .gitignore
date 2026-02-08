@@ -1,0 +1,34 @@
+# ===============================
+# Compiled binaries
+# ===============================
+menu
+fork_process
+shared_memory
+thread_comm
+priority_rr
+edf
+shared_memory_peterson
+sync_thread
+deadlock
+tlb_simulation
+page_replacement
+
+# ===============================
+# Object files
+# ===============================
+*.o
+*.out
+
+# ===============================
+# Editor / OS files
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.tmp
+.DS_Store
+
+# ===============================
+# WSL / Linux artifacts
+# ===============================
+*~
